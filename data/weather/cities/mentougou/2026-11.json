@@ -1,0 +1,90 @@
+{
+  "city": {
+    "id": "mentougou",
+    "name": "门头沟",
+    "province": "北京",
+    "timezone": "Asia/Shanghai"
+  },
+  "month": "2026-11",
+  "updatedAt": "2026-11-30T07:30:50.389Z",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "recordedAt": "2026-11-30T07:30:50.030Z",
+      "weatherCode": 0,
+      "currentWeatherCode": 0,
+      "currentTemp": 12.7,
+      "apparentTemp": 8.7,
+      "humidity": 24,
+      "wind": "西北风 2 级",
+      "windSpeed": 6.6,
+      "maxTemp": 14.5,
+      "minTemp": -1.8,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 2.55,
+      "sunrise": "2026-11-30T07:16",
+      "sunset": "2026-11-30T16:51",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "外套或针织",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "2.5 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 164",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西北风 2 级",
+          "advice": "风速 6.6 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "9°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:16",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:51",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "12/1最高温下降约 8°，注意保暖。",
+        "今天最低 -2°，注意防寒。",
+        "12/5降水概率较高，出门带伞。"
+      ],
+      "airQuality": {
+        "value": 164,
+        "label": "不健康",
+        "pm25": 16.1
+      }
+    }
+  ]
+}

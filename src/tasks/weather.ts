@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { chromium } from 'playwright';
+import { recordWeatherArchive } from '../archive/weather-history.js';
 import { sendImageBuffer, webhookUrl } from '../channels/wecom.js';
 import { loadWeatherConfig } from '../config/index.js';
 import { screenshotWeather } from '../renderers/screenshot.js';
@@ -33,7 +34,7 @@ async function weatherReport(city: City, forecastDays: number): Promise<WeatherR
   return { ...report, lifeIndexes: lifeIndexes(report), reminders: weatherReminders(report) };
 }
 
-export async function runWeather({ cityId, push }: { cityId?: string; push: boolean }): Promise<void> {
+export async function runWeather({ cityId, push, archive = push }: { cityId?: string; push: boolean; archive?: boolean }): Promise<void> {
   const config = await loadWeatherConfig();
   if (!config.enabled) {
     log('task', '天气任务已禁用');
@@ -63,6 +64,10 @@ export async function runWeather({ cityId, push }: { cityId?: string; push: bool
         const { width, height } = pngDimensions(png);
         const size = `${(png.length / 1024).toFixed(1)} KB`;
         log(city.name, `output/${stem}.{html,png} · ${width}×${height} · ${size}${png.length > render.preferredSizeKB * 1024 ? ' · 超出推荐大小' : ''}`);
+        if (archive) {
+          const archived = await recordWeatherArchive(report);
+          log(city.name, `已归档至 data/weather/cities/${city.id}/${archived.date.slice(0, 7)}.json (${archived.date})`);
+        }
         if (push) {
           await sendImageBuffer(png);
           log(city.name, '企业微信已确认接收图片');
@@ -80,8 +85,13 @@ export async function runWeather({ cityId, push }: { cityId?: string; push: bool
 
 export async function runWeatherCommand(push: boolean): Promise<void> {
   try {
-    const { values } = parseArgs({ options: { city: { type: 'string' } } });
-    await runWeather({ cityId: values.city, push });
+    const { values } = parseArgs({
+      options: {
+        city: { type: 'string' },
+        archive: { type: 'boolean', default: false },
+      },
+    });
+    await runWeather({ cityId: values.city, push, archive: push || values.archive });
   } catch (error) {
     console.error(`[${new Date().toISOString()} · weather] ${reason(error)}`);
     process.exitCode = 1;

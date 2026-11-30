@@ -2,11 +2,28 @@ name: DailyPush weather
 
 on:
   schedule:
-    - cron: '44 1 1 12 *'
+    - cron: '30 23 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/weather/**'
+      - 'config.json'
+      - 'src/pages/**'
+      - 'src/archive/**'
+      - 'src/build-pages.ts'
+      - 'src/renderers/weather/icons.ts'
+      - 'src/renderers/weather/theme.ts'
+      - 'src/utils/weather-code.ts'
+      - '.github/workflows/weather.yml'
   workflow_dispatch:
     inputs:
       send:
         description: Send a real weather image to WeCom
+        type: boolean
+        default: false
+      archive:
+        description: Archive weather data into data/weather/ and commit
         type: boolean
         default: false
 
@@ -19,12 +36,13 @@ concurrency:
 
 jobs:
   weather:
+    if: github.event_name != 'push'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
@@ -45,13 +63,32 @@ jobs:
 
       - name: Generate weather preview
         if: github.event_name == 'workflow_dispatch' && !inputs.send
-        run: npm run preview
+        run: |
+          if [[ "${{ inputs.archive }}" == "true" ]]; then
+            npm run preview -- --archive
+          else
+            npm run preview
+          fi
 
       - name: Send weather images to WeCom
         if: github.event_name == 'schedule' || inputs.send
         env:
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
         run: npm run push:weather
+
+      - name: Commit weather archive
+        if: github.event_name == 'schedule' || inputs.send || inputs.archive
+        run: |
+          if [[ -n "$(git status --porcelain data/weather)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/weather
+            git commit -m "chore: 归档每日天气数据"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No weather archive changes to commit."
+          fi
 
       - name: Save generated weather images
         if: ${{ !cancelled() }}
@@ -73,3 +110,45 @@ jobs:
               echo "- $(basename "$image") ($(stat -c %s "$image") bytes)" >> "$GITHUB_STEP_SUMMARY"
             fi
           done
+
+  build-pages:
+    needs: [weather]
+    if: always() && (needs.weather.result == 'success' || needs.weather.result == 'skipped')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build weather archive pages
+        run: npm run build:pages
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: output/pages
+
+  deploy-pages:
+    needs: build-pages
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

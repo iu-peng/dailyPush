@@ -7,10 +7,18 @@
     "cities": [
       {
         "id": "yuncheng",
-        "name": "运城",
+        "name": "运城恒大名都",
         "province": "山西",
-        "latitude": 35.02,
-        "longitude": 111,
+        "latitude": 35.0632,
+        "longitude": 110.9759,
+        "timezone": "Asia/Shanghai"
+      },
+      {
+        "id": "mentougou",
+        "name": "门头沟",
+        "province": "北京",
+        "latitude": 39.9391,
+        "longitude": 116.0951,
         "timezone": "Asia/Shanghai"
       }
     ],

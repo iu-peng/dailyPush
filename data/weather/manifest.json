@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-11-30T07:30:50.389Z",
+  "cities": [
+    {
+      "id": "mentougou",
+      "name": "门头沟",
+      "province": "北京",
+      "timezone": "Asia/Shanghai",
+      "months": [
+        "2026-11"
+      ],
+      "latestDate": "2026-11-30",
+      "totalDays": 1
+    },
+    {
+      "id": "yuncheng",
+      "name": "运城恒大名都",
+      "province": "山西",
+      "timezone": "Asia/Shanghai",
+      "months": [
+        "2026-11"
+      ],
+      "latestDate": "2026-11-30",
+      "totalDays": 1
+    }
+  ]
+}

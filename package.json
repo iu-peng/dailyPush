@@ -9,7 +9,8 @@
     "preview:mock": "tsx src/preview-mock.ts",
     "test:wecom": "node --env-file-if-exists=.env --import tsx src/test-wecom.ts",
     "preview": "tsx src/index.ts",
-    "push:weather": "node --env-file-if-exists=.env --import tsx src/push-weather.ts"
+    "push:weather": "node --env-file-if-exists=.env --import tsx src/push-weather.ts",
+    "build:pages": "tsx src/build-pages.ts"
   },
   "type": "module",
   "engines": {
