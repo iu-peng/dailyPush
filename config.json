@@ -1,0 +1,23 @@
+{
+  "timezone": "Asia/Shanghai",
+  "weather": {
+    "enabled": true,
+    "forecastDays": 7,
+    "layout": "iphone14",
+    "cities": [
+      {
+        "id": "yuncheng",
+        "name": "运城",
+        "province": "山西",
+        "latitude": 35.02,
+        "longitude": 111,
+        "timezone": "Asia/Shanghai"
+      }
+    ],
+    "render": {
+      "format": "png",
+      "maxSizeKB": 2048,
+      "preferredSizeKB": 500
+    }
+  }
+}

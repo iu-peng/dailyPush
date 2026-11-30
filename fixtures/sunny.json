@@ -1,0 +1,10 @@
+{
+  "current": { "temperature": 6, "apparentTemperature": 4, "humidity": 56, "weatherCode": 1, "isDay": true, "wind": "东北风 2 级", "windSpeed": 9 },
+  "hours": [6, 8, 11, 12, 11, 8, 6, 4],
+  "hourCodes": [1, 0, 0, 0, 1, 1, 0, 0],
+  "days": [[12,2,0,10],[13,1,0,0],[11,2,2,20],[8,-1,61,80],[9,-2,0,0],[11,0,0,0],[12,1,2,15]],
+  "uv": 2,
+  "aqi": { "value": 56, "label": "中等", "pm25": 13 },
+  "coat": ["厚外套", "早晚注意保暖"],
+  "reminders": ["周四有小雨，出门带伞。", "周五最低 −2°，早起注意保暖。"]
+}

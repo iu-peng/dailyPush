@@ -1,0 +1,11 @@
+{
+  "name": "运城市盐湖区中心城区气象观测示例",
+  "current": { "temperature": -12, "apparentTemperature": null, "humidity": null, "weatherCode": 999, "isDay": false, "wind": null, "windSpeed": null },
+  "hours": [-12,-12,-12,-12,-12,-12,-12,-12],
+  "hourCodes": [999, 45, 48, 51, 66, 95, 0, 0],
+  "hourRain": [null, null, 0, 55, 80, 93, null, null],
+  "days": [[-12,-12,999,null],[24,23,95,99],[0,-2,66,85],[-18,-22,75,90],[3,-10,45,null],[3,3,0,0],[12,2,2,25]],
+  "uv": null,
+  "coat": ["厚外套", "低温时注意保暖"],
+  "reminders": ["周三最高气温较周二下降 24°，注意保暖。", "周四最低 −22°，留意道路结冰。", "周二有雷阵雨，尽量避开户外活动。"]
+}
