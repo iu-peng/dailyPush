@@ -1,0 +1,75 @@
+name: DailyPush weather
+
+on:
+  schedule:
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+    inputs:
+      send:
+        description: Send a real weather image to WeCom
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dailypush-weather
+  cancel-in-progress: false
+
+jobs:
+  weather:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Chromium and CJK fonts
+        run: |
+          npx playwright install --with-deps --only-shell chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+
+      - name: Test and type-check
+        run: |
+          npm test
+          npm run typecheck
+
+      - name: Generate weather preview
+        if: github.event_name == 'workflow_dispatch' && !inputs.send
+        run: npm run preview
+
+      - name: Send weather images to WeCom
+        if: github.event_name == 'schedule' || inputs.send
+        env:
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+        run: npm run push:weather
+
+      - name: Save generated weather images
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: dailypush-weather-${{ github.run_attempt }}
+          path: output/weather-*.png
+          if-no-files-found: ignore
+          retention-days: 3
+
+      - name: Write run summary
+        if: ${{ !cancelled() }}
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          echo "Weather job: $JOB_STATUS" >> "$GITHUB_STEP_SUMMARY"
+          for image in output/weather-*.png; do
+            if [[ -f "$image" ]]; then
+              echo "- $(basename "$image") ($(stat -c %s "$image") bytes)" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
