@@ -2,7 +2,7 @@ name: DailyPush weather
 
 on:
   schedule:
-    - cron: '49 1 1 12 *'
+    - cron: '44 1 1 12 *'
   workflow_dispatch:
     inputs:
       send:
