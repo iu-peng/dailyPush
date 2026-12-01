@@ -1,0 +1,89 @@
+{
+  "city": {
+    "id": "yuncheng",
+    "name": "运城恒大名都",
+    "province": "山西",
+    "timezone": "Asia/Shanghai"
+  },
+  "month": "2026-12",
+  "updatedAt": "2026-12-01T03:06:02.547Z",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "recordedAt": "2026-12-01T03:06:02.186Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 2,
+      "currentTemp": 13.9,
+      "apparentTemp": 10.8,
+      "humidity": 38,
+      "wind": "东风 2 级",
+      "windSpeed": 6,
+      "maxTemp": 16.5,
+      "minTemp": 4.5,
+      "precipitationProbability": 2,
+      "precipitationSum": 0,
+      "uvIndex": 3.25,
+      "sunrise": "2026-12-01T07:25",
+      "sunset": "2026-12-01T17:24",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "2%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "外套或针织",
+          "advice": "分层穿搭便于增减"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.3 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 168",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东风 2 级",
+          "advice": "风速 6 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "11°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:25",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:24",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "12/6降水概率较高，出门带伞。",
+        "今天早晚温差大，适时增减衣物。"
+      ],
+      "airQuality": {
+        "value": 168,
+        "label": "不健康",
+        "pm25": 69.2
+      }
+    }
+  ]
+}

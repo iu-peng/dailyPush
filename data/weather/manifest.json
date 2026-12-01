@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:30:50.389Z",
+  "updatedAt": "2026-12-01T03:06:05.061Z",
   "cities": [
     {
       "id": "mentougou",
@@ -7,10 +7,11 @@
       "province": "北京",
       "timezone": "Asia/Shanghai",
       "months": [
+        "2026-12",
         "2026-11"
       ],
-      "latestDate": "2026-11-30",
-      "totalDays": 1
+      "latestDate": "2026-12-01",
+      "totalDays": 2
     },
     {
       "id": "yuncheng",
@@ -18,10 +19,11 @@
       "province": "山西",
       "timezone": "Asia/Shanghai",
       "months": [
+        "2026-12",
         "2026-11"
       ],
-      "latestDate": "2026-11-30",
-      "totalDays": 1
+      "latestDate": "2026-12-01",
+      "totalDays": 2
     }
   ]
 }

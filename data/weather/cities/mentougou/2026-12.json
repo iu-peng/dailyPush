@@ -1,0 +1,89 @@
+{
+  "city": {
+    "id": "mentougou",
+    "name": "门头沟",
+    "province": "北京",
+    "timezone": "Asia/Shanghai"
+  },
+  "month": "2026-12",
+  "updatedAt": "2026-12-01T03:06:05.061Z",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "recordedAt": "2026-12-01T03:06:04.721Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 0,
+      "currentTemp": 4.7,
+      "apparentTemp": 0.4,
+      "humidity": 23,
+      "wind": "东南风 1 级",
+      "windSpeed": 5.4,
+      "maxTemp": 6.1,
+      "minTemp": -1.5,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 2.5,
+      "sunrise": "2026-12-01T07:17",
+      "sunset": "2026-12-01T16:51",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "厚外套",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "2.5 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "敏感偏高 · 129",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东南风 1 级",
+          "advice": "风速 5.4 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "0°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:17",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:51",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -1°，注意防寒。",
+        "12/5降水概率较高，出门带伞。"
+      ],
+      "airQuality": {
+        "value": 129,
+        "label": "敏感偏高",
+        "pm25": 25.1
+      }
+    }
+  ]
+}
