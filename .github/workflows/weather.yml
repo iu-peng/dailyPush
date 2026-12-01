@@ -2,7 +2,7 @@ name: DailyPush weather
 
 on:
   schedule:
-    - cron: '30 7 * * *'
+    - cron: '30 9 1 12 *'
       timezone: Asia/Shanghai
   workflow_dispatch:
     inputs:
