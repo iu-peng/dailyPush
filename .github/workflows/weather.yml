@@ -2,7 +2,10 @@ name: DailyPush weather
 
 on:
   schedule:
-    - cron: '30 23 * * *'
+    # 每日 07:27 (Asia/Shanghai)，避开 GitHub Actions 整点/半点 (:00/:30) 调度高峰
+    - cron: '27 23 * * *'
+    # 临时验证用：今日 10:35 (Asia/Shanghai)，验证收到企微推送后可删去此行
+    - cron: '35 2 1 12 *'
   push:
     branches:
       - main
