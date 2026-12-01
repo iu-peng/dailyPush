@@ -207,7 +207,7 @@ footer b { color: #22466c; }
   width: 390px;
   height: 844px;
   padding: 0 12px 11px;
-  grid-template-rows: 222px 122px 237px 197px 19px;
+  grid-template-rows: 218px 122px 233px 205px 19px;
   gap: 9px;
   background: #eff4f9;
 }
@@ -261,11 +261,11 @@ footer b { color: #22466c; }
 .iphone14 .day svg { width: 24px; height: 24px; }
 .iphone14 .day small, .iphone14 .day > span { font-size: 10px; }
 .iphone14 .legend { margin-top: 5px; font-size: 10px; }
-.iphone14 .indexes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 14px; margin: 5px 0 8px; }
-.iphone14 .index { border-radius: 0; border-top: 1px solid #e8eef4; background: transparent; padding: 5px 0 2px; gap: 7px; }
+.iphone14 .indexes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; margin: 4px 0 6px; }
+.iphone14 .index { border-radius: 0; border-top: 1px solid #e8eef4; background: transparent; padding: 4px 0 2px; gap: 7px; }
 .iphone14 .index-icon { width: 25px; height: 25px; }
 .iphone14 .index > div:last-child { display: grid; flex: 1; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 4px; }
 .iphone14 .index-value { text-align: right; font-size: 13px; }
 .iphone14 .index small { grid-column: 1 / -1; font-size: 10px; }
-.iphone14 .reminders { border-radius: 9px; padding: 7px 8px; }
+.iphone14 .reminders { border-radius: 9px; padding: 5px 8px; font-size: 11px; line-height: 15px; }
 .iphone14 footer { padding-inline: 4px; font-size: 10px; }
