@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:06:05.061Z",
+  "updatedAt": "2026-12-02T18:19:54.543Z",
   "cities": [
     {
       "id": "mentougou",
@@ -10,8 +10,8 @@
         "2026-12",
         "2026-11"
       ],
-      "latestDate": "2026-12-01",
-      "totalDays": 2
+      "latestDate": "2026-12-03",
+      "totalDays": 3
     },
     {
       "id": "yuncheng",
@@ -22,8 +22,8 @@
         "2026-12",
         "2026-11"
       ],
-      "latestDate": "2026-12-01",
-      "totalDays": 2
+      "latestDate": "2026-12-03",
+      "totalDays": 3
     }
   ]
 }
