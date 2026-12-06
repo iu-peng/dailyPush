@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-05T04:32:29.588Z",
+  "updatedAt": "2026-12-06T04:04:24.085Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -313,6 +313,83 @@
         "value": 196,
         "label": "不健康",
         "pm25": 41.2
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "recordedAt": "2026-12-06T04:04:23.710Z",
+      "weatherCode": 75,
+      "currentWeatherCode": 3,
+      "currentTemp": 0.8,
+      "apparentTemp": -3.3,
+      "humidity": 68,
+      "wind": "西南风 2 级",
+      "windSpeed": 9.4,
+      "maxTemp": 4,
+      "minTemp": -1.1,
+      "precipitationProbability": 100,
+      "precipitationSum": 8.4,
+      "uvIndex": 0.85,
+      "sunrise": "2026-12-06T07:22",
+      "sunset": "2026-12-06T16:50",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "100%",
+          "advice": "出门携带雨伞"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "0.8 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 188",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西南风 2 级",
+          "advice": "风速 9.4 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-3°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:22",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:50",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天降水概率很高，出门带伞。",
+        "今天最低 -1°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 188,
+        "label": "不健康",
+        "pm25": 36
       }
     }
   ]
