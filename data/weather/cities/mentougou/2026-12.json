@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-06T04:04:24.085Z",
+  "updatedAt": "2026-12-07T04:22:36.700Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -390,6 +390,83 @@
         "value": 188,
         "label": "不健康",
         "pm25": 36
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "recordedAt": "2026-12-07T04:22:36.375Z",
+      "weatherCode": 73,
+      "currentWeatherCode": 2,
+      "currentTemp": 0.4,
+      "apparentTemp": -2.3,
+      "humidity": 78,
+      "wind": "东风 1 级",
+      "windSpeed": 0.7,
+      "maxTemp": 1,
+      "minTemp": -3.9,
+      "precipitationProbability": 100,
+      "precipitationSum": 0.6,
+      "uvIndex": 2.35,
+      "sunrise": "2026-12-07T07:23",
+      "sunset": "2026-12-07T16:50",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "100%",
+          "advice": "出门携带雨伞"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "2.4 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "敏感偏高 · 126",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东风 1 级",
+          "advice": "风速 0.7 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-2°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:23",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:50",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天降水概率很高，出门带伞。",
+        "今天最低 -4°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 126,
+        "label": "敏感偏高",
+        "pm25": 25.7
       }
     }
   ]
