@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-08T08:20:56.726Z",
+  "updatedAt": "2026-12-09T07:46:52.076Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -543,6 +543,83 @@
         "value": 74,
         "label": "中等",
         "pm25": 21.1
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "recordedAt": "2026-12-09T07:46:51.702Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 1,
+      "currentTemp": 6.5,
+      "apparentTemp": 3.2,
+      "humidity": 50,
+      "wind": "西南风 1 级",
+      "windSpeed": 4.6,
+      "maxTemp": 6.8,
+      "minTemp": -0.8,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 3.2,
+      "sunrise": "2026-12-09T07:32",
+      "sunset": "2026-12-09T17:24",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "厚外套",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.2 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "中等 · 98",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西南风 1 级",
+          "advice": "风速 4.6 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "3°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:32",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:24",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -1°，注意防寒。",
+        "12/12降水概率较高，出门带伞。"
+      ],
+      "airQuality": {
+        "value": 98,
+        "label": "中等",
+        "pm25": 23.2
       }
     }
   ]
