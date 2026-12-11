@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-10T11:23:01.322Z",
+  "updatedAt": "2026-12-11T12:09:38.767Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -697,6 +697,83 @@
         "value": 113,
         "label": "敏感偏高",
         "pm25": 43.2
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "recordedAt": "2026-12-11T12:09:38.243Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 3,
+      "currentTemp": 3.6,
+      "apparentTemp": -0.4,
+      "humidity": 68,
+      "wind": "东风 2 级",
+      "windSpeed": 11.4,
+      "maxTemp": 5.6,
+      "minTemp": -1,
+      "precipitationProbability": 3,
+      "precipitationSum": 0,
+      "uvIndex": 3.05,
+      "sunrise": "2026-12-11T07:33",
+      "sunset": "2026-12-11T17:24",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "3%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "敏感偏高 · 148",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东风 2 级",
+          "advice": "风速 11.4 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "0°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:33",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:24",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -1°，注意防寒。",
+        "12/12降水概率较高，出门带伞。"
+      ],
+      "airQuality": {
+        "value": 148,
+        "label": "敏感偏高",
+        "pm25": 38.4
       }
     }
   ]
