@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-11T12:09:41.592Z",
+  "updatedAt": "2026-12-12T12:23:05.025Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -773,6 +773,82 @@
         "value": 192,
         "label": "不健康",
         "pm25": 162.1
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "recordedAt": "2026-12-12T12:23:04.611Z",
+      "weatherCode": 45,
+      "currentWeatherCode": 2,
+      "currentTemp": -4.9,
+      "apparentTemp": -8.5,
+      "humidity": 86,
+      "wind": "西北风 1 级",
+      "windSpeed": 4.7,
+      "maxTemp": -2.2,
+      "minTemp": -9.2,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 1.9,
+      "sunrise": "2026-12-12T07:27",
+      "sunset": "2026-12-12T16:50",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "1.9 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "很不健康 · 203",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西北风 1 级",
+          "advice": "风速 4.7 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-8°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:27",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:50",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -9°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 203,
+        "label": "很不健康",
+        "pm25": 180.2
       }
     }
   ]
