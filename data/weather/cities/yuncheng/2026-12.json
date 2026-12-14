@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-13T10:05:03.774Z",
+  "updatedAt": "2026-12-14T10:54:00.729Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -927,6 +927,83 @@
         "value": 76,
         "label": "中等",
         "pm25": 18.3
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "recordedAt": "2026-12-14T10:54:00.343Z",
+      "weatherCode": 73,
+      "currentWeatherCode": 3,
+      "currentTemp": -1,
+      "apparentTemp": -5.7,
+      "humidity": 65,
+      "wind": "东风 3 级",
+      "windSpeed": 12.5,
+      "maxTemp": 1.6,
+      "minTemp": -1.5,
+      "precipitationProbability": 99,
+      "precipitationSum": 1.2,
+      "uvIndex": 3.2,
+      "sunrise": "2026-12-14T07:35",
+      "sunset": "2026-12-14T17:25",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "99%",
+          "advice": "出门携带雨伞"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.2 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "中等 · 80",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东风 3 级",
+          "advice": "风速 12.5 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-6°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:35",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:25",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天降水概率很高，出门带伞。",
+        "今天最低 -1°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 80,
+        "label": "中等",
+        "pm25": 33.2
       }
     }
   ]
