@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-20T02:01:12.300Z",
+  "updatedAt": "2026-12-21T02:22:42.166Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -1387,6 +1387,83 @@
         "value": 152,
         "label": "不健康",
         "pm25": 76.6
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "recordedAt": "2026-12-21T02:22:41.658Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 3,
+      "currentTemp": 0.6,
+      "apparentTemp": -2.9,
+      "humidity": 58,
+      "wind": "东北风 1 级",
+      "windSpeed": 4,
+      "maxTemp": 5,
+      "minTemp": -3.4,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 2.75,
+      "sunrise": "2026-12-21T07:40",
+      "sunset": "2026-12-21T17:28",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "2.8 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 161",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "东北风 1 级",
+          "advice": "风速 4 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-3°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:40",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:28",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "12/25最高温下降约 7°，注意保暖。",
+        "今天最低 -3°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 161,
+        "label": "不健康",
+        "pm25": 90.1
       }
     }
   ]
