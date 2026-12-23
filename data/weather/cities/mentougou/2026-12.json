@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-22T03:59:40.692Z",
+  "updatedAt": "2026-12-23T03:26:17.621Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -1536,6 +1536,84 @@
         "value": 206,
         "label": "很不健康",
         "pm25": 115
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "recordedAt": "2026-12-23T03:26:17.182Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 0,
+      "currentTemp": 3.6,
+      "apparentTemp": -1.1,
+      "humidity": 24,
+      "wind": "西北风 2 级",
+      "windSpeed": 7.5,
+      "maxTemp": 5.4,
+      "minTemp": -6.9,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 2.5,
+      "sunrise": "2026-12-23T07:34",
+      "sunset": "2026-12-23T16:54",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "2.5 · 较弱",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 197",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西北风 2 级",
+          "advice": "风速 7.5 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-1°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:34",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "16:54",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "12/24最高温下降约 6°，注意保暖。",
+        "今天最低 -7°，注意防寒。",
+        "今天早晚温差大，适时增减衣物。"
+      ],
+      "airQuality": {
+        "value": 197,
+        "label": "不健康",
+        "pm25": 70.3
       }
     }
   ]
