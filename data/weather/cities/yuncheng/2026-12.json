@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-27T02:41:53.536Z",
+  "updatedAt": "2026-12-28T02:58:38.416Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -1924,6 +1924,83 @@
         "value": 116,
         "label": "敏感偏高",
         "pm25": 45.6
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "recordedAt": "2026-12-28T02:58:38.039Z",
+      "weatherCode": 0,
+      "currentWeatherCode": 0,
+      "currentTemp": 3.5,
+      "apparentTemp": -1.6,
+      "humidity": 18,
+      "wind": "西南风 2 级",
+      "windSpeed": 9.5,
+      "maxTemp": 7.3,
+      "minTemp": -2.1,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 3.25,
+      "sunrise": "2026-12-28T07:43",
+      "sunset": "2026-12-28T17:32",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.3 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "不健康 · 170",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西南风 2 级",
+          "advice": "风速 9.5 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-2°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:43",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:32",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "1/1最高温下降约 6°，注意保暖。",
+        "今天最低 -2°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 170,
+        "label": "不健康",
+        "pm25": 93.8
       }
     }
   ]
