@@ -6,7 +6,7 @@
     "timezone": "Asia/Shanghai"
   },
   "month": "2026-12",
-  "updatedAt": "2026-12-30T03:35:37.284Z",
+  "updatedAt": "2026-12-31T03:45:23.408Z",
   "days": [
     {
       "date": "2026-12-01",
@@ -2153,6 +2153,83 @@
         "value": 152,
         "label": "不健康",
         "pm25": 68.5
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "recordedAt": "2026-12-31T03:45:23.076Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 0,
+      "currentTemp": 3.6,
+      "apparentTemp": -2.1,
+      "humidity": 37,
+      "wind": "西北风 3 级",
+      "windSpeed": 16.3,
+      "maxTemp": 4.2,
+      "minTemp": -4.2,
+      "precipitationProbability": 57,
+      "precipitationSum": 0,
+      "uvIndex": 3.3,
+      "sunrise": "2026-12-31T07:43",
+      "sunset": "2026-12-31T17:34",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "57%",
+          "advice": "出门携带雨伞"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.3 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "敏感偏高 · 127",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西北风 3 级",
+          "advice": "风速 16.3 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-2°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:43",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:34",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -4°，注意防寒。",
+        "今天可能下雨，出门带伞。"
+      ],
+      "airQuality": {
+        "value": 127,
+        "label": "敏感偏高",
+        "pm25": 27.9
       }
     }
   ]
