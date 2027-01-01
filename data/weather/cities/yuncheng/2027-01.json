@@ -1,0 +1,88 @@
+{
+  "city": {
+    "id": "yuncheng",
+    "name": "运城恒大名都",
+    "province": "山西",
+    "timezone": "Asia/Shanghai"
+  },
+  "month": "2027-01",
+  "updatedAt": "2027-01-01T03:52:10.392Z",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "recordedAt": "2027-01-01T03:52:09.899Z",
+      "weatherCode": 3,
+      "currentWeatherCode": 1,
+      "currentTemp": -0.9,
+      "apparentTemp": -6.7,
+      "humidity": 13,
+      "wind": "西风 3 级",
+      "windSpeed": 12.3,
+      "maxTemp": 0.7,
+      "minTemp": -6,
+      "precipitationProbability": 0,
+      "precipitationSum": 0,
+      "uvIndex": 3.25,
+      "sunrise": "2027-01-01T07:44",
+      "sunset": "2027-01-01T17:34",
+      "lifeIndexes": [
+        {
+          "icon": "rain",
+          "label": "降水概率",
+          "value": "0%",
+          "advice": "降水概率较低"
+        },
+        {
+          "icon": "coat",
+          "label": "穿衣建议",
+          "value": "羽绒服",
+          "advice": "早晚加一层保暖"
+        },
+        {
+          "icon": "uv",
+          "label": "紫外线",
+          "value": "3.3 · 中等",
+          "advice": "日常防护即可"
+        },
+        {
+          "icon": "air",
+          "label": "空气质量",
+          "value": "中等 · 62",
+          "advice": "US AQI · 模型估算"
+        },
+        {
+          "icon": "wind",
+          "label": "当前风力",
+          "value": "西风 3 级",
+          "advice": "风速 12.3 km/h"
+        },
+        {
+          "icon": "feels",
+          "label": "当前体感",
+          "value": "-7°",
+          "advice": "按体感增减衣物"
+        },
+        {
+          "icon": "sunrise",
+          "label": "日出",
+          "value": "07:44",
+          "advice": "当地时间"
+        },
+        {
+          "icon": "sunset",
+          "label": "日落",
+          "value": "17:34",
+          "advice": "当地时间"
+        }
+      ],
+      "reminders": [
+        "今天最低 -6°，注意防寒。"
+      ],
+      "airQuality": {
+        "value": 62,
+        "label": "中等",
+        "pm25": 9.4
+      }
+    }
+  ]
+}
